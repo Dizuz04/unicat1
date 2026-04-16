@@ -1,0 +1,10 @@
+#Thu Apr 16 15:52:17 BRT 2026
+base.0=C\:\\Users\\Usuário\\Downloads\\criar_conta_layout\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.1=C\:\\Users\\Usuário\\Downloads\\criar_conta_layout\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.2=C\:\\Users\\Usuário\\Downloads\\criar_conta_layout\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\14\\classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=14/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex

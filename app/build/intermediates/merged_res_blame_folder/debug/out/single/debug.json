@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.criarconta.app-merged_res-29:/layout_activity_criar_conta.xml.flat",
+        "source": "com.example.criarconta.app-main-31:/layout/activity_criar_conta.xml"
+    },
+    {
+        "merged": "com.example.criarconta.app-merged_res-29:/drawable_bg_input.xml.flat",
+        "source": "com.example.criarconta.app-main-31:/drawable/bg_input.xml"
+    }
+]
